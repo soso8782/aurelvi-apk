@@ -1,9 +1,9 @@
 {
-  "version": "0.3.18",
-  "versionCode": 16,
+  "version": "0.3.19",
+  "versionCode": 17,
   "package": "sk.openpanel.nspanel",
-  "file": "Aurelvi-0.3.18.apk",
-  "sha256": "ac27fddf18d03edb7a406bbbdd8e11acb0aeea7ead0af6c99c1ce10d27fe1b37",
-  "notes": "Aurelvi 0.3.18, built and signed by GitHub Actions with the new release key. Panels with an APK signed by the old OpenPanel Development key must uninstall the old app once before installing this one.",
-  "sourceCommit": "151edbf82e25da49df571318ef7960f636f574a4"
+  "file": "Aurelvi-0.3.19.apk",
+  "sha256": "65124a46c9f9a0e9b2a46f73d4d3f5b1cbd9c01f7a8bd39e0ac8a152c4e63a85",
+  "notes": "Aurelvi 0.3.19, built and signed by GitHub Actions with the new release key. Panels with an APK signed by the old OpenPanel Development key must uninstall the old app once before installing this one.",
+  "sourceCommit": "f25858b3a9c95dbb0afda0ce72eb89f19531fd7c"
 }
